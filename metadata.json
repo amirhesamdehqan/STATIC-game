@@ -1,0 +1,6 @@
+{
+  "name": "STATIC: THE INVISIBLE",
+  "description": "An endless monochrome analog CRT survival game where movement makes you visible and stillness hides you in the static.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
